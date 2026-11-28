@@ -1,0 +1,364 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "questions",
+    "title": "Questions & Papers"
+  },
+  "count": 18,
+  "sources": [
+    {
+      "id": "aph-senate-qon",
+      "name": "Senate questions on notice",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate"
+      ],
+      "domain": "questions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/Senate_chamber_documents/qon",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 2013,
+      "checked": "2026-11-28",
+      "description": "A database of questions placed on notice in the Senate and the answers given, covering questions on the Notice Paper from 5 February 2013. Earlier answers are in Senate Hansard."
+    },
+    {
+      "id": "aph-questions-in-writing",
+      "name": "House questions in writing",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "House of Representatives"
+      ],
+      "domain": "questions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/HoR/Questions_In_Writing",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "A database of questions placed on notice in the House of Representatives and the answers ministers gave. A list of unanswered questions is updated each sitting day."
+    },
+    {
+      "id": "aph-tabled-documents",
+      "name": "Tabled documents",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "domain": "questions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Tabled_documents",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 2022,
+      "checked": "2026-11-28",
+      "description": "Documents presented in the Senate and the House of Representatives since 2022, the 47th Parliament, searchable by house and date."
+    },
+    {
+      "id": "nsw-questions",
+      "name": "NSW questions and answers tracking",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/questions-and-answers-tracking",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Questions asked by members in the Legislative Assembly and Legislative Council, listed by date with filters."
+    },
+    {
+      "id": "nsw-tabled-papers",
+      "name": "NSW tabled papers",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/tabled-papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Search and filter the list of tabled papers for tabling details and the documents themselves, including historic papers."
+    },
+    {
+      "id": "vic-questions",
+      "name": "Victorian questions and responses",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.vic.gov.au/parliamentary-activity/questions/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "A questions database holding responses to questions on notice. Questions and responses also appear in Hansard."
+    },
+    {
+      "id": "vic-tabled-documents",
+      "name": "Victorian tabled documents",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.vic.gov.au/parliamentary-activity/tabled-documents/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Documents formally presented to Parliament, with a search of what has been tabled."
+    },
+    {
+      "id": "qld-questions",
+      "name": "Questions on Notice and Answers",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Questions-on-Notice-and-Answers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1995,
+      "checked": "2026-11-28",
+      "description": "Questions on notice and their answers in two series: from 2004 onwards, and 1995 to 2003."
+    },
+    {
+      "id": "qld-tabled-papers",
+      "name": "Queensland tabled papers",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Tabled-Papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1860,
+      "checked": "2026-11-28",
+      "description": "Online tabled papers, and registers of Legislative Assembly tabled papers from May 1860 to September 2024."
+    },
+    {
+      "id": "qld-open-api",
+      "name": "Queensland Parliament Open API",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Open-Data",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Open data from the Legislative Assembly over a versioned public API: members, petitions, tabled papers and broadcasting. It is released under a Creative Commons licence and terms of service."
+    },
+    {
+      "id": "sa-questions",
+      "name": "SA parliamentary questions and answers",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://questions.parliament.sa.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Questions asked in the House of Assembly and Legislative Council, showing who asked, of whom, the portfolio and when the answer was tabled."
+    },
+    {
+      "id": "tas-ha-tabled-papers",
+      "name": "House of Assembly tabled papers",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.tas.gov.au/house-of-assembly/tabled-papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Papers tabled in the House of Assembly, listed year by year."
+    },
+    {
+      "id": "tas-lc-tabled-papers",
+      "name": "Legislative Council tabled papers",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.tas.gov.au/legislative-council/tabled-papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1998,
+      "checked": "2026-11-28",
+      "description": "Papers tabled in the Legislative Council, listed year by year from 1998."
+    },
+    {
+      "id": "act-questions",
+      "name": "ACT Assembly questions",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://questions.parliament.act.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The Legislative Assembly's dedicated questions site, reached from the In the Chamber pages."
+    },
+    {
+      "id": "act-question-time",
+      "name": "ACT question time transcripts",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.hansard.act.gov.au/hansard/questions.htm",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Proof transcripts of question time for recent sitting days. They are removed once the questions are published in the weekly Hansard."
+    },
+    {
+      "id": "act-tabled-papers",
+      "name": "ACT tabled papers",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.act.gov.au/parliamentary-business/in-the-chamber/tabled_papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Papers presented to the Legislative Assembly."
+    },
+    {
+      "id": "nt-written-questions",
+      "name": "NT written questions",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://parliament.nt.gov.au/business/written-questions",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Written questions asked in the Legislative Assembly."
+    },
+    {
+      "id": "nt-tabled-papers",
+      "name": "NT tabled papers",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://parliament.nt.gov.au/business/tabled-papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Papers tabled in the Legislative Assembly."
+    }
+  ]
+}

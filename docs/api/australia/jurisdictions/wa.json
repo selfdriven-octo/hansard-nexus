@@ -1,0 +1,58 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "wa",
+    "name": "Western Australia"
+  },
+  "count": 2,
+  "sources": [
+    {
+      "id": "wa-hansard",
+      "name": "WA Hansard search",
+      "custodian": "Parliament of Western Australia",
+      "jurisdiction": "wa",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.wa.gov.au/hansard/search",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "XML",
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1870,
+      "checked": null,
+      "description": "The official record of debates in the Legislative Council and Legislative Assembly, from 1870 to the present. View Hansard by day or search it; daily pages offer XML and PDF downloads."
+    },
+    {
+      "id": "wa-hansard-archive",
+      "name": "WA Hansard and video archive",
+      "custodian": "Parliament of Western Australia",
+      "jurisdiction": "wa",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.wa.gov.au/hansard/hansard.nsf/screenDailyTranscriptsLA",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1870,
+      "checked": null,
+      "description": "Routes into debates of the 42nd Parliament, the 35th to 41st Parliaments from August 2000, and historical Hansard from 1870 to July 2000, with video galleries from the 40th Parliament on."
+    }
+  ]
+}

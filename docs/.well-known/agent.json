@@ -1,0 +1,113 @@
+{
+  "schema_version": "1.0",
+  "name": "hansard.nexus",
+  "description": "A Nexus for Intelligent Democracy. A read-only directory of official sources for the parliamentary record, starting with Australia (81 sources across the Commonwealth, state and territory parliaments).",
+  "url": "https://hansard.nexus/",
+  "version": "1.0.0",
+  "provider": {
+    "name": "hansard.nexus",
+    "url": "https://hansard.nexus/",
+    "companion_of": "https://dsociety.io/",
+    "sibling_of": "https://government.nexus/"
+  },
+  "documentation_url": "https://hansard.nexus/agents/",
+  "identity": {
+    "type": "KERI",
+    "aid": "<being-autonomic-identifier>",
+    "note": "Placeholder until an autonomic identifier is provisioned for hansard.nexus."
+  },
+  "capabilities": {
+    "read_only": true,
+    "authentication": "none",
+    "streaming": false,
+    "formats": [
+      "application/json",
+      "text/plain"
+    ]
+  },
+  "interfaces": [
+    {
+      "id": "api-index",
+      "type": "http-json",
+      "method": "GET",
+      "url": "https://hansard.nexus/api/index.json",
+      "description": "Entry point listing editions and every endpoint."
+    },
+    {
+      "id": "llms-txt",
+      "type": "text",
+      "method": "GET",
+      "url": "https://hansard.nexus/llms.txt",
+      "description": "Plain-language guide for language models."
+    }
+  ],
+  "skills": [
+    {
+      "id": "list-sources",
+      "name": "List sources",
+      "description": "Every source in an edition.",
+      "endpoint": "https://hansard.nexus/api/australia/sources.json",
+      "examples": [
+        "Where do Australian parliaments publish Hansard?"
+      ]
+    },
+    {
+      "id": "by-jurisdiction",
+      "name": "Sources by jurisdiction",
+      "description": "Sources for one parliament.",
+      "endpoint": "https://hansard.nexus/api/australia/jurisdictions/{jurisdiction}.json",
+      "parameters": {
+        "jurisdiction": [
+          "cth",
+          "nsw",
+          "vic",
+          "qld",
+          "wa",
+          "sa",
+          "tas",
+          "act",
+          "nt"
+        ]
+      },
+      "examples": [
+        "Where is the Queensland Record of Proceedings?"
+      ]
+    },
+    {
+      "id": "by-domain",
+      "name": "Sources by domain",
+      "description": "Sources for one of the six domains.",
+      "endpoint": "https://hansard.nexus/api/australia/domains/{domain}.json",
+      "parameters": {
+        "domain": [
+          "debates",
+          "committees",
+          "decisions",
+          "questions",
+          "members",
+          "archive"
+        ]
+      },
+      "examples": [
+        "Where are divisions and minutes recorded for each Australian parliament?"
+      ]
+    },
+    {
+      "id": "apis-only",
+      "name": "Machine APIs",
+      "description": "Only sources that expose an API, with formats and key requirements.",
+      "endpoint": "https://hansard.nexus/api/australia/apis.json",
+      "examples": [
+        "Which Australian parliaments offer Hansard through an API?"
+      ]
+    }
+  ],
+  "usage_policy": {
+    "cite": "Cite the custodian and link to the source url, not hansard.nexus, when presenting the record.",
+    "freshness": "Each record carries a checked date. Treat records with checked = null as unverified.",
+    "record": "Hansard is an edited report rather than a verbatim transcript, and proof transcripts can change before the official version. Say which version was read.",
+    "licences": "Copyright and reuse terms are set by each parliament. Check the source before reuse.",
+    "scope": "hansard.nexus is independent and not affiliated with any parliament listed. It points to the record; it holds none."
+  },
+  "updated": "2026-11-28"
+}

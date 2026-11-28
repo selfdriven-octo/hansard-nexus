@@ -1,0 +1,111 @@
+{
+  "name": "hansard.nexus",
+  "tagline": "A Nexus for Intelligent Democracy",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "description": "Read-only JSON index of official sources for the parliamentary record: Hansard, committees, minutes, questions, members and broadcast. Static files; no key, no rate limit beyond GitHub Pages.",
+  "editions": [
+    {
+      "id": "australia",
+      "name": "Australia",
+      "count": 81,
+      "page": "https://hansard.nexus/australia/",
+      "sources": "https://hansard.nexus/api/australia/sources.json",
+      "apis": "https://hansard.nexus/api/australia/apis.json",
+      "jurisdictions": [
+        {
+          "id": "cth",
+          "name": "Commonwealth",
+          "url": "https://hansard.nexus/api/australia/jurisdictions/cth.json"
+        },
+        {
+          "id": "nsw",
+          "name": "New South Wales",
+          "url": "https://hansard.nexus/api/australia/jurisdictions/nsw.json"
+        },
+        {
+          "id": "vic",
+          "name": "Victoria",
+          "url": "https://hansard.nexus/api/australia/jurisdictions/vic.json"
+        },
+        {
+          "id": "qld",
+          "name": "Queensland",
+          "url": "https://hansard.nexus/api/australia/jurisdictions/qld.json"
+        },
+        {
+          "id": "wa",
+          "name": "Western Australia",
+          "url": "https://hansard.nexus/api/australia/jurisdictions/wa.json"
+        },
+        {
+          "id": "sa",
+          "name": "South Australia",
+          "url": "https://hansard.nexus/api/australia/jurisdictions/sa.json"
+        },
+        {
+          "id": "tas",
+          "name": "Tasmania",
+          "url": "https://hansard.nexus/api/australia/jurisdictions/tas.json"
+        },
+        {
+          "id": "act",
+          "name": "Australian Capital Territory",
+          "url": "https://hansard.nexus/api/australia/jurisdictions/act.json"
+        },
+        {
+          "id": "nt",
+          "name": "Northern Territory",
+          "url": "https://hansard.nexus/api/australia/jurisdictions/nt.json"
+        }
+      ],
+      "domains": [
+        {
+          "id": "debates",
+          "name": "Chamber Debates",
+          "url": "https://hansard.nexus/api/australia/domains/debates.json"
+        },
+        {
+          "id": "committees",
+          "name": "Committees & Estimates",
+          "url": "https://hansard.nexus/api/australia/domains/committees.json"
+        },
+        {
+          "id": "decisions",
+          "name": "Votes & Minutes",
+          "url": "https://hansard.nexus/api/australia/domains/decisions.json"
+        },
+        {
+          "id": "questions",
+          "name": "Questions & Papers",
+          "url": "https://hansard.nexus/api/australia/domains/questions.json"
+        },
+        {
+          "id": "members",
+          "name": "Members",
+          "url": "https://hansard.nexus/api/australia/domains/members.json"
+        },
+        {
+          "id": "archive",
+          "name": "Archive & Broadcast",
+          "url": "https://hansard.nexus/api/australia/domains/archive.json"
+        }
+      ]
+    }
+  ],
+  "record_fields": {
+    "id": "stable slug",
+    "name": "source name",
+    "custodian": "parliament or body responsible",
+    "jurisdiction": "cth|nsw|vic|qld|wa|sa|tas|act|nt",
+    "chambers": "the houses or chambers the source covers",
+    "domain": "one of the six domain ids",
+    "url": "custodian's own address",
+    "access": "Portal|API|Download|Video",
+    "standards": "formats and standards, e.g. XML, PDF, CSV, OpenAPI",
+    "key_required": "true if an API key or registration is needed",
+    "from": "earliest year the source says it covers, null if it does not say",
+    "checked": "ISO date the link was last opened and confirmed, null if unchecked",
+    "description": "short summary"
+  }
+}

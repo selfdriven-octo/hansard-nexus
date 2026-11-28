@@ -1,0 +1,230 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "members",
+    "title": "Members"
+  },
+  "count": 11,
+  "sources": [
+    {
+      "id": "aph-senators-members",
+      "name": "Senators and Members",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "domain": "members",
+      "url": "https://www.aph.gov.au/Senators_and_Members",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current senators and members of the House of Representatives, with a list for each chamber."
+    },
+    {
+      "id": "parliamentary-handbook",
+      "name": "Parliamentary Handbook",
+      "custodian": "Parliamentary Library",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "domain": "members",
+      "url": "https://handbook.aph.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "CSV"
+      ],
+      "key_required": false,
+      "from": 1901,
+      "checked": "2026-11-28",
+      "description": "Biographical and parliamentary records from 1901 to today: members and senators, ministries, shadow ministries and elections. Search results download as CSV."
+    },
+    {
+      "id": "nsw-members",
+      "name": "NSW Members and Ministers",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Members of the Legislative Assembly and Legislative Council, including those serving as ministers."
+    },
+    {
+      "id": "vic-members",
+      "name": "Victorian Members of Parliament",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.vic.gov.au/members/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Search the members of both Houses by keyword or location."
+    },
+    {
+      "id": "qld-members",
+      "name": "Queensland current members",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.qld.gov.au/Members/Current-Members",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current members of the Legislative Assembly, including ministers and shadow ministers."
+    },
+    {
+      "id": "qld-former-members",
+      "name": "Former Members Register",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.qld.gov.au/Members/Former-Members/Former-Members-Register",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The register of former members of the Queensland Parliament."
+    },
+    {
+      "id": "sa-members",
+      "name": "SA member details",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.sa.gov.au/en/Members/Member-Details",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "A member search that opens on current members and can switch to former or all members."
+    },
+    {
+      "id": "tas-ha-members",
+      "name": "House of Assembly members",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.tas.gov.au/house-of-assembly/currentmembers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current members of the House of Assembly, with a contact list."
+    },
+    {
+      "id": "tas-lc-members",
+      "name": "Legislative Council members",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "Legislative Council"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.tas.gov.au/legislative-council/members",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current members of the Legislative Council, with a printable list."
+    },
+    {
+      "id": "act-members",
+      "name": "ACT current members",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.act.gov.au/members/current",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current members of the Legislative Assembly. Former members are listed alongside."
+    },
+    {
+      "id": "nt-members",
+      "name": "NT members",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "members",
+      "url": "https://parliament.nt.gov.au/members",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Members of the Legislative Assembly of the Northern Territory."
+    }
+  ]
+}

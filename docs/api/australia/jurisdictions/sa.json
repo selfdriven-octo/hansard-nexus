@@ -1,0 +1,155 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "sa",
+    "name": "South Australia"
+  },
+  "count": 7,
+  "sources": [
+    {
+      "id": "sa-hansard",
+      "name": "Parliament of South Australia Hansard",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.sa.gov.au/en/About-Parliament/Hansard",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The official report of debates, published after 4pm on the day following each sitting. It links to keyword search, calendar search, second reading search and the member and subject indices."
+    },
+    {
+      "id": "sa-hansard-search",
+      "name": "SA Hansard search",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://hansardsearch.parliament.sa.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": null,
+      "description": "The search site behind South Australian Hansard: words and phrases, date ranges, members, a calendar view and second readings of bills."
+    },
+    {
+      "id": "sa-parliament-api",
+      "name": "SA Parliament public API",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://hansardsearch.parliament.sa.gov.au/docs/api/index.html",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": null,
+      "description": "A public API for South Australian parliamentary records, documented as an OpenAPI specification."
+    },
+    {
+      "id": "sa-committees",
+      "name": "SA Parliament committees",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.sa.gov.au/en/Committees/Committees-Home",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The standing and temporary committees the Parliament forms from its own members to investigate issues as they arise."
+    },
+    {
+      "id": "sa-questions",
+      "name": "SA parliamentary questions and answers",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://questions.parliament.sa.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Questions asked in the House of Assembly and Legislative Council, showing who asked, of whom, the portfolio and when the answer was tabled."
+    },
+    {
+      "id": "sa-members",
+      "name": "SA member details",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.sa.gov.au/en/Members/Member-Details",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "A member search that opens on current members and can switch to former or all members."
+    },
+    {
+      "id": "sa-broadcast",
+      "name": "SA live broadcast",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.sa.gov.au/en/About-Parliament/Live-Broadcast",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "A live webcast of proceedings of the Parliament of South Australia on programmed sitting days."
+    }
+  ]
+}

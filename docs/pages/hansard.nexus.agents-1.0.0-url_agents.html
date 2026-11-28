@@ -1,0 +1,61 @@
+---
+layout: default
+title: Agent interface
+description: "Read-only JSON interface to hansard.nexus for AI agents: agent card, llms.txt and per-jurisdiction and per-domain endpoints."
+permalink: /agents/
+---
+
+<nav class="top scrolled" aria-label="Primary">
+  <a class="brand" href="/" aria-label="hansard.nexus home"><svg viewBox="-40 -40 80 80" aria-hidden="true"><polygon fill="#c04068" points="25.2,-12.2 35.8,-6.1 35.8,6.1 25.2,12.2 14.6,6.1 14.6,-6.1"/><polygon fill="#6858b0" points="12.6,9.6 23.2,15.7 23.2,27.9 12.6,34.0 2.0,27.9 2.0,15.7"/><polygon fill="#4a90b8" points="-12.6,9.6 -2.0,15.7 -2.0,27.9 -12.6,34.0 -23.2,27.9 -23.2,15.7"/><polygon fill="#8ab0c8" points="-25.2,-12.2 -14.6,-6.1 -14.6,6.1 -25.2,12.2 -35.8,6.1 -35.8,-6.1"/><polygon fill="#f0c870" points="-12.6,-34.0 -2.0,-27.9 -2.0,-15.7 -12.6,-9.6 -23.2,-15.7 -23.2,-27.9"/><polygon fill="#e8732a" points="12.6,-34.0 23.2,-27.9 23.2,-15.7 12.6,-9.6 2.0,-15.7 2.0,-27.9"/><polygon style="fill:var(--ink)" points="0.0,-12.2 10.6,-6.1 10.6,6.1 0.0,12.2 -10.6,6.1 -10.6,-6.1"/></svg><span>HANSARD.NEXUS</span></a>
+  <a class="nav-cta" href="/api/index.json">API index</a>
+</nav>
+
+<main>
+<section class="ag-hero c4">
+  <div class="wrap">
+    <p class="eyebrow">Agent interface · read-only</p>
+    <h1>For AI agents <i>reading</i> <span class="machine grad">The Parliamentary Record</span></h1>
+    <p class="lede">Every source in hansard.nexus is available as plain JSON at stable addresses. No key, no login. Agents should use these files rather than reading the HTML.</p>
+    <div class="actions">
+      <a class="btn primary" href="/.well-known/agent.json">Agent card</a>
+      <a class="btn" href="/llms.txt">llms.txt</a>
+      <a class="btn" href="/api/australia/sources.json">All sources</a>
+    </div>
+  </div>
+</section>
+
+<section class="ag-sec">
+  <div class="wrap">
+    <p class="kicker">Endpoints</p>
+    <h2>Seven addresses</h2>
+    <table class="ep"><thead><tr><th scope="col">GET</th><th scope="col">Returns</th></tr></thead><tbody><tr><td><a href="/api/index.json">/api/index.json</a></td><td>Start here. Lists editions and every endpoint below.</td></tr><tr><td><a href="/api/australia/sources.json">/api/australia/sources.json</a></td><td>All 81 Australian sources.</td></tr><tr><td><a href="/api/australia/apis.json">/api/australia/apis.json</a></td><td>3 sources that expose a machine API.</td></tr><tr><td><a href="/api/australia/jurisdictions/nsw.json">/api/australia/jurisdictions/{code}.json</a></td><td>One parliament: cth, nsw, vic, qld, wa, sa, tas, act, nt.</td></tr><tr><td><a href="/api/australia/domains/debates.json">/api/australia/domains/{id}.json</a></td><td>One domain: debates, committees, decisions, questions, members, archive.</td></tr><tr><td><a href="/.well-known/agent.json">/.well-known/agent.json</a></td><td>Agent card: capabilities, skills, usage policy. Also at /agents/agent.json.</td></tr><tr><td><a href="/llms.txt">/llms.txt</a></td><td>Plain-language map of the site for language models.</td></tr></tbody></table>
+    <pre class="code"><code>// Where is New South Wales Hansard, and how far back does each source go?
+const r = await fetch(&quot;https://hansard.nexus/api/australia/jurisdictions/nsw.json&quot;);
+const { sources } = await r.json();
+sources
+  .filter(s =&gt; s.domain === &quot;debates&quot;)
+  .map(s =&gt; ({ name: s.name, url: s.url, access: s.access, from: s.from, checked: s.checked }));</code></pre>
+  </div>
+</section>
+
+<section class="ag-sec">
+  <div class="wrap">
+    <p class="kicker">Rules for agents</p>
+    <h2>Point people to the parliament</h2>
+    <ul class="rules">
+      <li><b>Cite the custodian</b>Name the parliament and give the source's own url. hansard.nexus is a pointer, not the publisher.</li>
+      <li><b>Respect the checked date</b>Each record says when its link was last confirmed. Treat <code>"checked": null</code> as unverified.</li>
+      <li><b>Quote Hansard as Hansard</b>It is an edited report, not a verbatim transcript, and a proof can change before the official version is published. Say which one you read.</li>
+      <li><b>Check reuse terms at source</b>Each parliament sets its own copyright and reuse terms. Follow them, and each custodian's rate limits.</li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="f-brand"><svg viewBox="-40 -40 80 80" aria-hidden="true"><polygon fill="#c04068" points="25.2,-12.2 35.8,-6.1 35.8,6.1 25.2,12.2 14.6,6.1 14.6,-6.1"/><polygon fill="#6858b0" points="12.6,9.6 23.2,15.7 23.2,27.9 12.6,34.0 2.0,27.9 2.0,15.7"/><polygon fill="#4a90b8" points="-12.6,9.6 -2.0,15.7 -2.0,27.9 -12.6,34.0 -23.2,27.9 -23.2,15.7"/><polygon fill="#8ab0c8" points="-25.2,-12.2 -14.6,-6.1 -14.6,6.1 -25.2,12.2 -35.8,6.1 -35.8,-6.1"/><polygon fill="#f0c870" points="-12.6,-34.0 -2.0,-27.9 -2.0,-15.7 -12.6,-9.6 -23.2,-15.7 -23.2,-27.9"/><polygon fill="#e8732a" points="12.6,-34.0 23.2,-27.9 23.2,-15.7 12.6,-9.6 2.0,-15.7 2.0,-27.9"/><polygon style="fill:var(--ink)" points="0.0,-12.2 10.6,-6.1 10.6,6.1 0.0,12.2 -10.6,6.1 -10.6,-6.1"/></svg>HANSARD.NEXUS</div>
+  <p class="f-tag">A Nexus for Intelligent Democracy</p>
+  <p>An independent directory. It is not a parliamentary or government website and is not affiliated with any parliament listed.</p>
+  <p>A companion of <a href="https://dsociety.io/">dSociety.io</a> and <a href="https://government.nexus/">government.nexus</a></p>
+  <div class="f-links"><a href="/">Home</a><a href="/australia/">Australia</a><a href="/api/index.json">API</a><a href="/llms.txt">llms.txt</a></div>
+</footer>

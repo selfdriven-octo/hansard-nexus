@@ -1,0 +1,239 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "decisions",
+    "title": "Votes & Minutes"
+  },
+  "count": 11,
+  "sources": [
+    {
+      "id": "aph-votes-proceedings",
+      "name": "Votes and Proceedings",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "decisions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/HoR/Votes_and_Proceedings",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The official record of the proceedings and decisions of the House of Representatives and the Federation Chamber, and of members' attendance. Calendar links open HTML and PDF versions in ParlInfo."
+    },
+    {
+      "id": "aph-journals",
+      "name": "Journals of the Senate",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate"
+      ],
+      "domain": "decisions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/Senate_chamber_documents/Journals_of_the_Senate",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1901,
+      "checked": "2026-11-28",
+      "description": "The Senate's formal record for each sitting day, in PDF and HTML. Further links reach Journals back to 1973 in ParlInfo and back to 1901."
+    },
+    {
+      "id": "aph-house-divisions",
+      "name": "Divisions: House of Representatives",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "House of Representatives"
+      ],
+      "domain": "decisions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/HoR/Divisions",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The House of Representatives page for divisions, the recorded votes of the House."
+    },
+    {
+      "id": "aph-senate-divisions",
+      "name": "Divisions: Senate",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate"
+      ],
+      "domain": "decisions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/Senate_chamber_documents/Divisions",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The Senate page for divisions, the recorded votes of the Senate."
+    },
+    {
+      "id": "parlwork",
+      "name": "ParlWork",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "decisions",
+      "url": "https://parlwork.aph.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The business of both chambers as it happens: Senate Live with the Dynamic Red, House Live and Federation Live with Live Minutes, plus questions, notices of motion and bills."
+    },
+    {
+      "id": "nsw-votes-proceedings",
+      "name": "NSW Votes and proceedings",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/legislative-assembly/votes-proceedings",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The official record of proceedings in the Legislative Assembly on each sitting day: its minutes, recording resolutions and other events."
+    },
+    {
+      "id": "nsw-lc-minutes",
+      "name": "NSW Legislative Council minutes",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Council"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/legislative-council/minutes",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The Legislative Council's official record: the motions moved, the progress of bills and how members voted in each division."
+    },
+    {
+      "id": "vic-minutes",
+      "name": "Minutes of the Houses",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.vic.gov.au/parliamentary-activity/minutes-and-votes/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1996,
+      "checked": "2026-11-28",
+      "description": "Each House's official record of its actions and decisions, kept separate from Hansard. The database runs back to 1996, with older documents on a historical page."
+    },
+    {
+      "id": "vic-house-documents",
+      "name": "House documents search",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.vic.gov.au/parliamentary-activity/house-documents/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1996,
+      "checked": "2026-11-28",
+      "description": "Finds notice papers, minutes and other House documents for both Houses, back to 1996."
+    },
+    {
+      "id": "tas-live-votes",
+      "name": "Live Votes and Proceedings",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.tas.gov.au/house-of-assembly/live-votes-and-proceedings",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "An informal, short-form guide to House of Assembly proceedings, updated through each sitting day. The Votes and Proceedings remain the official record."
+    },
+    {
+      "id": "act-chamber-documents",
+      "name": "ACT chamber documents",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.act.gov.au/parliamentary-business/in-the-chamber/chamber-documents",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Minutes of Proceedings, notice papers, daily programs and questions on notice papers for each sitting day, in PDF and Word, with an index to the minutes."
+    }
+  ]
+}

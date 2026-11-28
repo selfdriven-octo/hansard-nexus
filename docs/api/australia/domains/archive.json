@@ -1,0 +1,296 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "archive",
+    "title": "Archive & Broadcast"
+  },
+  "count": 14,
+  "sources": [
+    {
+      "id": "parlview",
+      "name": "ParlView",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "archive",
+      "url": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Video on demand for the Senate, the House, the Federation Chamber and committees, plus press conferences. Search by day or by date range."
+    },
+    {
+      "id": "aph-watch",
+      "name": "Watch, Read, Listen",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "archive",
+      "url": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Live streams of the House of Representatives, the Federation Chamber and the Senate, a schedule of proceedings and the Parliament's YouTube channel."
+    },
+    {
+      "id": "nsw-webcasts",
+      "name": "NSW Parliament webcasts",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.nsw.gov.au/webcasts",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Live video of Legislative Assembly and Legislative Council sittings and of public committee hearings."
+    },
+    {
+      "id": "vic-browse-hansard",
+      "name": "Browse Hansard and Argus records",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.vic.gov.au/parliamentary-activity/hansard/hansard-debate",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1851,
+      "checked": "2026-11-28",
+      "description": "Hansard and Argus PDFs from 1851 to the present, by day or week, beside progressive publishing from 2018."
+    },
+    {
+      "id": "vic-watch",
+      "name": "Watch Parliament of Victoria",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.vic.gov.au/watch/",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Parliament videos, sorted by date and refined by topic."
+    },
+    {
+      "id": "qld-broadcasts",
+      "name": "Live and Archived Broadcasts",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Live-and-Archived-Broadcasts",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Live chamber and committee broadcasts, with archived chamber and committee video that can be searched and filtered."
+    },
+    {
+      "id": "qld-indexes",
+      "name": "Indexes to Debates",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Record-of-Proceedings/Indexes-to-Debates",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1860,
+      "checked": "2026-11-28",
+      "description": "Hansard's indexes to parliamentary debates from 1860, for tracking a bill, following a subject or finding a member's speeches."
+    },
+    {
+      "id": "sa-broadcast",
+      "name": "SA live broadcast",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.sa.gov.au/en/About-Parliament/Live-Broadcast",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "A live webcast of proceedings of the Parliament of South Australia on programmed sitting days."
+    },
+    {
+      "id": "tas-broadcast",
+      "name": "Tasmanian broadcast links",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.tas.gov.au/broadcast",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Streams for the House of Assembly, the Legislative Council and the committee rooms, listed with their next sitting times."
+    },
+    {
+      "id": "act-broadcast",
+      "name": "ACT Assembly broadcasting",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://broadcast.parliament.act.gov.au/",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Live streams and video on demand of Assembly proceedings and committee hearings."
+    },
+    {
+      "id": "act-previous-assemblies",
+      "name": "ACT previous Assemblies",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.act.gov.au/parliamentary-business/in-the-chamber/previous-assemblies",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Assembly documents from earlier terms, the route Hansard gives for previous years' records."
+    },
+    {
+      "id": "nt-broadcast",
+      "name": "NT parliamentary broadcast",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://parliament.nt.gov.au/about/broadcast",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Watch and listen to the broadcast of the Legislative Assembly."
+    },
+    {
+      "id": "territory-stories",
+      "name": "Territory Stories",
+      "custodian": "Northern Territory Government",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://territorystories.nt.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The Northern Territory's digital collection, where the Legislative Assembly's debates, questions, minutes and indexes are held and searched. Its ParliamentNT collection lists more than 63,000 items."
+    },
+    {
+      "id": "wa-hansard-archive",
+      "name": "WA Hansard and video archive",
+      "custodian": "Parliament of Western Australia",
+      "jurisdiction": "wa",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.wa.gov.au/hansard/hansard.nsf/screenDailyTranscriptsLA",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1870,
+      "checked": null,
+      "description": "Routes into debates of the 42nd Parliament, the 35th to 41st Parliaments from August 2000, and historical Hansard from 1870 to July 2000, with video galleries from the 40th Parliament on."
+    }
+  ]
+}

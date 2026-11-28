@@ -1,0 +1,367 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "cth",
+    "name": "Commonwealth"
+  },
+  "count": 17,
+  "sources": [
+    {
+      "id": "aph-hansard",
+      "name": "Parliament of Australia Hansard",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "debates",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Hansard",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "XML",
+        "PDF"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The report of proceedings of the Senate, the House of Representatives, the Federation Chamber and all committees. Each sitting day is published as PDF, XML and HTML, with recent days shown as proofs."
+    },
+    {
+      "id": "parlinfo",
+      "name": "ParlInfo",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "debates",
+      "url": "https://parlinfo.aph.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1901,
+      "checked": "2026-11-28",
+      "description": "The Parliament's search database. It holds Hansard for both chambers from 1901, transcripts for Senate, House and joint committees, and the chamber documents that other pages link to."
+    },
+    {
+      "id": "aph-committees",
+      "name": "Parliamentary committees",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "domain": "committees",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Search every Senate, House and joint committee and its inquiries. Hearing transcripts are reported by Hansard and held in ParlInfo."
+    },
+    {
+      "id": "aph-senate-estimates",
+      "name": "Senate estimates",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate"
+      ],
+      "domain": "committees",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Senate_estimates",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Estimates of government expenditure, examined by Senate committees in each budget cycle. The page leads to hearing transcripts, live proceedings and estimates questions on notice."
+    },
+    {
+      "id": "aph-estimates-transcripts",
+      "name": "Estimates transcript schedule",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate"
+      ],
+      "domain": "committees",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Hansard/Estimates_Transcript_Schedule",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Hansard transcripts for recent rounds of estimates hearings, in tables by date and committee. Earlier estimates transcripts, back to 1988, are in ParlInfo."
+    },
+    {
+      "id": "aph-votes-proceedings",
+      "name": "Votes and Proceedings",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "decisions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/HoR/Votes_and_Proceedings",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The official record of the proceedings and decisions of the House of Representatives and the Federation Chamber, and of members' attendance. Calendar links open HTML and PDF versions in ParlInfo."
+    },
+    {
+      "id": "aph-journals",
+      "name": "Journals of the Senate",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate"
+      ],
+      "domain": "decisions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/Senate_chamber_documents/Journals_of_the_Senate",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1901,
+      "checked": "2026-11-28",
+      "description": "The Senate's formal record for each sitting day, in PDF and HTML. Further links reach Journals back to 1973 in ParlInfo and back to 1901."
+    },
+    {
+      "id": "aph-house-divisions",
+      "name": "Divisions: House of Representatives",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "House of Representatives"
+      ],
+      "domain": "decisions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/HoR/Divisions",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The House of Representatives page for divisions, the recorded votes of the House."
+    },
+    {
+      "id": "aph-senate-divisions",
+      "name": "Divisions: Senate",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate"
+      ],
+      "domain": "decisions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/Senate_chamber_documents/Divisions",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The Senate page for divisions, the recorded votes of the Senate."
+    },
+    {
+      "id": "parlwork",
+      "name": "ParlWork",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "decisions",
+      "url": "https://parlwork.aph.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The business of both chambers as it happens: Senate Live with the Dynamic Red, House Live and Federation Live with Live Minutes, plus questions, notices of motion and bills."
+    },
+    {
+      "id": "aph-senate-qon",
+      "name": "Senate questions on notice",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate"
+      ],
+      "domain": "questions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/Senate_chamber_documents/qon",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 2013,
+      "checked": "2026-11-28",
+      "description": "A database of questions placed on notice in the Senate and the answers given, covering questions on the Notice Paper from 5 February 2013. Earlier answers are in Senate Hansard."
+    },
+    {
+      "id": "aph-questions-in-writing",
+      "name": "House questions in writing",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "House of Representatives"
+      ],
+      "domain": "questions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/HoR/Questions_In_Writing",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "A database of questions placed on notice in the House of Representatives and the answers ministers gave. A list of unanswered questions is updated each sitting day."
+    },
+    {
+      "id": "aph-tabled-documents",
+      "name": "Tabled documents",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "domain": "questions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Tabled_documents",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 2022,
+      "checked": "2026-11-28",
+      "description": "Documents presented in the Senate and the House of Representatives since 2022, the 47th Parliament, searchable by house and date."
+    },
+    {
+      "id": "aph-senators-members",
+      "name": "Senators and Members",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "domain": "members",
+      "url": "https://www.aph.gov.au/Senators_and_Members",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current senators and members of the House of Representatives, with a list for each chamber."
+    },
+    {
+      "id": "parliamentary-handbook",
+      "name": "Parliamentary Handbook",
+      "custodian": "Parliamentary Library",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "domain": "members",
+      "url": "https://handbook.aph.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "CSV"
+      ],
+      "key_required": false,
+      "from": 1901,
+      "checked": "2026-11-28",
+      "description": "Biographical and parliamentary records from 1901 to today: members and senators, ministries, shadow ministries and elections. Search results download as CSV."
+    },
+    {
+      "id": "parlview",
+      "name": "ParlView",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "archive",
+      "url": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Video on demand for the Senate, the House, the Federation Chamber and committees, plus press conferences. Search by day or by date range."
+    },
+    {
+      "id": "aph-watch",
+      "name": "Watch, Read, Listen",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "archive",
+      "url": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Live streams of the House of Representatives, the Federation Chamber and the Senate, a schedule of proceedings and the Parliament's YouTube channel."
+    }
+  ]
+}

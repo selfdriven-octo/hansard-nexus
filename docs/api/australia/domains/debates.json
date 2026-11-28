@@ -1,0 +1,352 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "debates",
+    "title": "Chamber Debates"
+  },
+  "count": 16,
+  "sources": [
+    {
+      "id": "aph-hansard",
+      "name": "Parliament of Australia Hansard",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "debates",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Hansard",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "XML",
+        "PDF"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The report of proceedings of the Senate, the House of Representatives, the Federation Chamber and all committees. Each sitting day is published as PDF, XML and HTML, with recent days shown as proofs."
+    },
+    {
+      "id": "parlinfo",
+      "name": "ParlInfo",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "debates",
+      "url": "https://parlinfo.aph.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1901,
+      "checked": "2026-11-28",
+      "description": "The Parliament's search database. It holds Hansard for both chambers from 1901, transcripts for Senate, House and joint committees, and the chamber documents that other pages link to."
+    },
+    {
+      "id": "nsw-hansard",
+      "name": "NSW Hansard and House papers",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/hansard",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Browse both Houses by month, or search Hansard transcripts, tabled papers and minutes together. Other routes search by member or by bill."
+    },
+    {
+      "id": "nsw-hansard-api",
+      "name": "NSW Hansard API",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "XML",
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1991,
+      "checked": "2026-11-28",
+      "description": "A public API for sitting dates, members, bills and Hansard contents: daily transcripts in XML and PDF, a table of contents for each day, and fragments by topic or bill. It covers September 1991 to the present."
+    },
+    {
+      "id": "vic-hansard",
+      "name": "Parliament of Victoria Hansard",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.vic.gov.au/parliamentary-activity/hansard/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1866,
+      "checked": "2026-11-28",
+      "description": "The official report of the Parliament of Victoria from 1866 to the present. Proceedings from 1856 to 1866 were reported in the Argus newspaper, and current sitting days are published progressively."
+    },
+    {
+      "id": "vic-hansard-search",
+      "name": "Victorian Hansard search",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.vic.gov.au/hansardsearch/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1991,
+      "checked": "2026-11-28",
+      "description": "Keyword search of parliamentary debates from 1991 to the present day. The earlier search remains available at hansard.parliament.vic.gov.au."
+    },
+    {
+      "id": "qld-record-of-proceedings",
+      "name": "Record of Proceedings (Hansard)",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Record-of-Proceedings",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The official record of the debates and procedures of the Legislative Assembly, commonly called Hansard. Browse by sitting date or open the latest sitting week."
+    },
+    {
+      "id": "sa-hansard",
+      "name": "Parliament of South Australia Hansard",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.sa.gov.au/en/About-Parliament/Hansard",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The official report of debates, published after 4pm on the day following each sitting. It links to keyword search, calendar search, second reading search and the member and subject indices."
+    },
+    {
+      "id": "sa-hansard-search",
+      "name": "SA Hansard search",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://hansardsearch.parliament.sa.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": null,
+      "description": "The search site behind South Australian Hansard: words and phrases, date ranges, members, a calendar view and second readings of bills."
+    },
+    {
+      "id": "sa-parliament-api",
+      "name": "SA Parliament public API",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://hansardsearch.parliament.sa.gov.au/docs/api/index.html",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": null,
+      "description": "A public API for South Australian parliamentary records, documented as an OpenAPI specification."
+    },
+    {
+      "id": "tas-hansard",
+      "name": "Parliament of Tasmania Hansard",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.tas.gov.au/hansard",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Search the whole Hansard collection, or narrow by House of Assembly or Legislative Council member. Quick links lead to this year's sitting days and the bills debated."
+    },
+    {
+      "id": "tas-ha-proceedings",
+      "name": "House of Assembly chamber proceedings",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.tas.gov.au/house-of-assembly/chamber-proceedings",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 2018,
+      "checked": "2026-11-28",
+      "description": "House of Assembly proceedings by sitting calendar, one calendar a year, with 2018 to 2022 grouped together."
+    },
+    {
+      "id": "tas-lc-proceedings",
+      "name": "Legislative Council chamber proceedings",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.tas.gov.au/legislative-council/chamber-proceedings",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 2018,
+      "checked": "2026-11-28",
+      "description": "Legislative Council proceedings by sitting calendar, one calendar a year, with 2018 to 2022 grouped together."
+    },
+    {
+      "id": "act-hansard",
+      "name": "ACT Hansard",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "debates",
+      "url": "https://www.hansard.act.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1989,
+      "checked": "2026-11-28",
+      "description": "Debates of the Legislative Assembly in HTML and PDF, with a table of contents for each sitting day and subject and speech indexes from 1989. The final PDF transcripts are the official Hansard."
+    },
+    {
+      "id": "nt-parliamentary-record",
+      "name": "NT Parliamentary Record",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "debates",
+      "url": "https://parliament.nt.gov.au/business/parliamentary-record",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Debates, questions, minutes and indexes, listed Assembly by Assembly. Each link opens the matching collection in Territory Stories, where the records can be searched."
+    },
+    {
+      "id": "wa-hansard",
+      "name": "WA Hansard search",
+      "custodian": "Parliament of Western Australia",
+      "jurisdiction": "wa",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.wa.gov.au/hansard/search",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "XML",
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1870,
+      "checked": null,
+      "description": "The official record of debates in the Legislative Council and Legislative Assembly, from 1870 to the present. View Hansard by day or search it; daily pages offer XML and PDF downloads."
+    }
+  ]
+}

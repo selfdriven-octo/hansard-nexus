@@ -1,0 +1,39 @@
+# hansard.nexus
+
+> A Nexus for Intelligent Democracy. An independent, read-only directory of official sources for the parliamentary record: Hansard, committee transcripts, minutes and divisions, questions, members and broadcast. First edition: Australia, 81 sources, links checked 2026-11-28.
+
+Use the JSON endpoints below rather than scraping the HTML. Cite each source's custodian and url. Records with "checked": null could not be opened when last checked. Hansard is an edited report, not a verbatim transcript, and proofs can change. Reuse terms are set by each parliament.
+
+## Machine interface
+
+- [API index](https://hansard.nexus/api/index.json): every edition and endpoint
+- [Agent card](https://hansard.nexus/.well-known/agent.json): capabilities, skills and usage policy
+- [All Australian sources](https://hansard.nexus/api/australia/sources.json)
+- [Australian sources with an API](https://hansard.nexus/api/australia/apis.json)
+
+## By jurisdiction
+
+- [Commonwealth](https://hansard.nexus/api/australia/jurisdictions/cth.json)
+- [New South Wales](https://hansard.nexus/api/australia/jurisdictions/nsw.json)
+- [Victoria](https://hansard.nexus/api/australia/jurisdictions/vic.json)
+- [Queensland](https://hansard.nexus/api/australia/jurisdictions/qld.json)
+- [Western Australia](https://hansard.nexus/api/australia/jurisdictions/wa.json)
+- [South Australia](https://hansard.nexus/api/australia/jurisdictions/sa.json)
+- [Tasmania](https://hansard.nexus/api/australia/jurisdictions/tas.json)
+- [Australian Capital Territory](https://hansard.nexus/api/australia/jurisdictions/act.json)
+- [Northern Territory](https://hansard.nexus/api/australia/jurisdictions/nt.json)
+
+## By domain
+
+- [Chamber Debates](https://hansard.nexus/api/australia/domains/debates.json): Every Australian parliament publishes Hansard, the edited report of what was said in its chambers. The Commonwealth publishes each sitting day as PDF, XML and HTML, and the parliaments of New South Wales and South Australia run public APIs.
+- [Committees & Estimates](https://hansard.nexus/api/australia/domains/committees.json): Much of a parliament's scrutiny happens in committee. Hansard reports those hearings as well, and estimates hearings put ministers and officials on the record line by line.
+- [Votes & Minutes](https://hansard.nexus/api/australia/domains/decisions.json): Hansard records what was said. The formal record of what was decided goes by other names, Votes and Proceedings, Journals or Minutes, and divisions list how each member voted. Queensland folds both into a single Record of Proceedings.
+- [Questions & Papers](https://hansard.nexus/api/australia/domains/questions.json): Written questions and their answers are tracked in databases of their own, apart from the debates. Tabled papers are the documents laid before each house, and Queensland serves its tabled papers through an open API.
+- [Members](https://hansard.nexus/api/australia/domains/members.json): A speech means more when you know who gave it. Each parliament lists its current members, several keep registers of former members, and the Parliamentary Handbook holds federal records from 1901 to today.
+- [Archive & Broadcast](https://hansard.nexus/api/australia/domains/archive.json): The written record reaches back to the nineteenth century in several states, and the audiovisual record now sits beside it. Parliaments stream their sittings live, and several keep video archives you can search by day.
+
+## For people
+
+- [Home: all editions](https://hansard.nexus/)
+- [Australia edition](https://hansard.nexus/australia/)
+- [Agent interface guide](https://hansard.nexus/agents/)

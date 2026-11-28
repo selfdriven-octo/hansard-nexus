@@ -1,0 +1,229 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "domain": {
+    "id": "committees",
+    "title": "Committees & Estimates"
+  },
+  "count": 11,
+  "sources": [
+    {
+      "id": "aph-committees",
+      "name": "Parliamentary committees",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "domain": "committees",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Search every Senate, House and joint committee and its inquiries. Hearing transcripts are reported by Hansard and held in ParlInfo."
+    },
+    {
+      "id": "aph-senate-estimates",
+      "name": "Senate estimates",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate"
+      ],
+      "domain": "committees",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Senate_estimates",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Estimates of government expenditure, examined by Senate committees in each budget cycle. The page leads to hearing transcripts, live proceedings and estimates questions on notice."
+    },
+    {
+      "id": "aph-estimates-transcripts",
+      "name": "Estimates transcript schedule",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate"
+      ],
+      "domain": "committees",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Hansard/Estimates_Transcript_Schedule",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Hansard transcripts for recent rounds of estimates hearings, in tables by date and committee. Earlier estimates transcripts, back to 1988, are in ParlInfo."
+    },
+    {
+      "id": "nsw-committees",
+      "name": "NSW Parliament committees",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/committees",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Browse the committees of the NSW Parliament, which consider issues, review proposed laws and take public input through inquiries."
+    },
+    {
+      "id": "vic-committees",
+      "name": "Parliament of Victoria committees",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.vic.gov.au/committees",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Committees formed from one house or both, the inquiries they hold and the input they call for from the community."
+    },
+    {
+      "id": "qld-committees",
+      "name": "Work of committees",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.qld.gov.au/Work-of-Committees",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Queensland's committees with their inquiries, publications, and live and archived broadcasts of hearings."
+    },
+    {
+      "id": "qld-estimates",
+      "name": "Queensland estimates hearings",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.qld.gov.au/Work-of-Committees/Estimates-Hearings",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Estimates hearings held by Queensland's committees, with former estimates hearings kept alongside."
+    },
+    {
+      "id": "sa-committees",
+      "name": "SA Parliament committees",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.sa.gov.au/en/Committees/Committees-Home",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The standing and temporary committees the Parliament forms from its own members to investigate issues as they arise."
+    },
+    {
+      "id": "tas-committees",
+      "name": "Tasmanian parliamentary committees",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.tas.gov.au/committees",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current and former committees of the Legislative Council, the House of Assembly and both Houses jointly."
+    },
+    {
+      "id": "act-committee-transcripts",
+      "name": "ACT committee transcripts",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/transcripts",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Transcripts of evidence taken at Assembly committee hearings. Hansard lists them by Assembly term and marks proof transcripts that may still be corrected."
+    },
+    {
+      "id": "nt-committees",
+      "name": "NT Legislative Assembly committees",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "committees",
+      "url": "https://parliament.nt.gov.au/committees",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Committees of the Legislative Assembly and their inquiries."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "description": "Sources that expose a machine API.",
+  "count": 3,
+  "sources": [
+    {
+      "id": "nsw-hansard-api",
+      "name": "NSW Hansard API",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "XML",
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1991,
+      "checked": "2026-11-28",
+      "description": "A public API for sitting dates, members, bills and Hansard contents: daily transcripts in XML and PDF, a table of contents for each day, and fragments by topic or bill. It covers September 1991 to the present."
+    },
+    {
+      "id": "sa-parliament-api",
+      "name": "SA Parliament public API",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://hansardsearch.parliament.sa.gov.au/docs/api/index.html",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": null,
+      "description": "A public API for South Australian parliamentary records, documented as an OpenAPI specification."
+    },
+    {
+      "id": "qld-open-api",
+      "name": "Queensland Parliament Open API",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Open-Data",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Open data from the Legislative Assembly over a versioned public API: members, petitions, tabled papers and broadcasting. It is released under a Creative Commons licence and terms of service."
+    }
+  ]
+}

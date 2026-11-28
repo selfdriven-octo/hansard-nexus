@@ -1,0 +1,16 @@
+title: "hansard.nexus"
+description: "A Nexus for Intelligent Democracy. A directory of the record parliaments already publish, starting with Australia."
+baseurl: ""
+url: "https://hansard.nexus"
+defaults:
+  - scope:
+      path: "pages"
+      type: "pages"
+    values:
+      layout: default
+include:
+  - .well-known
+  - llms.txt
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag

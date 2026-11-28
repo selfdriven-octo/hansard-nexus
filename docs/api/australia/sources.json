@@ -1,0 +1,1706 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "home": "https://hansard.nexus/australia/",
+  "agents": "https://hansard.nexus/agents/",
+  "domains": [
+    {
+      "id": "debates",
+      "title": "Chamber Debates"
+    },
+    {
+      "id": "committees",
+      "title": "Committees & Estimates"
+    },
+    {
+      "id": "decisions",
+      "title": "Votes & Minutes"
+    },
+    {
+      "id": "questions",
+      "title": "Questions & Papers"
+    },
+    {
+      "id": "members",
+      "title": "Members"
+    },
+    {
+      "id": "archive",
+      "title": "Archive & Broadcast"
+    }
+  ],
+  "jurisdictions": [
+    {
+      "id": "cth",
+      "name": "Commonwealth"
+    },
+    {
+      "id": "nsw",
+      "name": "New South Wales"
+    },
+    {
+      "id": "vic",
+      "name": "Victoria"
+    },
+    {
+      "id": "qld",
+      "name": "Queensland"
+    },
+    {
+      "id": "wa",
+      "name": "Western Australia"
+    },
+    {
+      "id": "sa",
+      "name": "South Australia"
+    },
+    {
+      "id": "tas",
+      "name": "Tasmania"
+    },
+    {
+      "id": "act",
+      "name": "Australian Capital Territory"
+    },
+    {
+      "id": "nt",
+      "name": "Northern Territory"
+    }
+  ],
+  "sources": [
+    {
+      "id": "aph-hansard",
+      "name": "Parliament of Australia Hansard",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "debates",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Hansard",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "XML",
+        "PDF"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The report of proceedings of the Senate, the House of Representatives, the Federation Chamber and all committees. Each sitting day is published as PDF, XML and HTML, with recent days shown as proofs."
+    },
+    {
+      "id": "parlinfo",
+      "name": "ParlInfo",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "debates",
+      "url": "https://parlinfo.aph.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1901,
+      "checked": "2026-11-28",
+      "description": "The Parliament's search database. It holds Hansard for both chambers from 1901, transcripts for Senate, House and joint committees, and the chamber documents that other pages link to."
+    },
+    {
+      "id": "nsw-hansard",
+      "name": "NSW Hansard and House papers",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/hansard",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Browse both Houses by month, or search Hansard transcripts, tabled papers and minutes together. Other routes search by member or by bill."
+    },
+    {
+      "id": "nsw-hansard-api",
+      "name": "NSW Hansard API",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "XML",
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1991,
+      "checked": "2026-11-28",
+      "description": "A public API for sitting dates, members, bills and Hansard contents: daily transcripts in XML and PDF, a table of contents for each day, and fragments by topic or bill. It covers September 1991 to the present."
+    },
+    {
+      "id": "vic-hansard",
+      "name": "Parliament of Victoria Hansard",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.vic.gov.au/parliamentary-activity/hansard/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1866,
+      "checked": "2026-11-28",
+      "description": "The official report of the Parliament of Victoria from 1866 to the present. Proceedings from 1856 to 1866 were reported in the Argus newspaper, and current sitting days are published progressively."
+    },
+    {
+      "id": "vic-hansard-search",
+      "name": "Victorian Hansard search",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.vic.gov.au/hansardsearch/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1991,
+      "checked": "2026-11-28",
+      "description": "Keyword search of parliamentary debates from 1991 to the present day. The earlier search remains available at hansard.parliament.vic.gov.au."
+    },
+    {
+      "id": "qld-record-of-proceedings",
+      "name": "Record of Proceedings (Hansard)",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Record-of-Proceedings",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The official record of the debates and procedures of the Legislative Assembly, commonly called Hansard. Browse by sitting date or open the latest sitting week."
+    },
+    {
+      "id": "sa-hansard",
+      "name": "Parliament of South Australia Hansard",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.sa.gov.au/en/About-Parliament/Hansard",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The official report of debates, published after 4pm on the day following each sitting. It links to keyword search, calendar search, second reading search and the member and subject indices."
+    },
+    {
+      "id": "sa-hansard-search",
+      "name": "SA Hansard search",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://hansardsearch.parliament.sa.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": null,
+      "description": "The search site behind South Australian Hansard: words and phrases, date ranges, members, a calendar view and second readings of bills."
+    },
+    {
+      "id": "sa-parliament-api",
+      "name": "SA Parliament public API",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://hansardsearch.parliament.sa.gov.au/docs/api/index.html",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": null,
+      "description": "A public API for South Australian parliamentary records, documented as an OpenAPI specification."
+    },
+    {
+      "id": "tas-hansard",
+      "name": "Parliament of Tasmania Hansard",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.tas.gov.au/hansard",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Search the whole Hansard collection, or narrow by House of Assembly or Legislative Council member. Quick links lead to this year's sitting days and the bills debated."
+    },
+    {
+      "id": "tas-ha-proceedings",
+      "name": "House of Assembly chamber proceedings",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.tas.gov.au/house-of-assembly/chamber-proceedings",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 2018,
+      "checked": "2026-11-28",
+      "description": "House of Assembly proceedings by sitting calendar, one calendar a year, with 2018 to 2022 grouped together."
+    },
+    {
+      "id": "tas-lc-proceedings",
+      "name": "Legislative Council chamber proceedings",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.tas.gov.au/legislative-council/chamber-proceedings",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 2018,
+      "checked": "2026-11-28",
+      "description": "Legislative Council proceedings by sitting calendar, one calendar a year, with 2018 to 2022 grouped together."
+    },
+    {
+      "id": "act-hansard",
+      "name": "ACT Hansard",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "debates",
+      "url": "https://www.hansard.act.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1989,
+      "checked": "2026-11-28",
+      "description": "Debates of the Legislative Assembly in HTML and PDF, with a table of contents for each sitting day and subject and speech indexes from 1989. The final PDF transcripts are the official Hansard."
+    },
+    {
+      "id": "nt-parliamentary-record",
+      "name": "NT Parliamentary Record",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "debates",
+      "url": "https://parliament.nt.gov.au/business/parliamentary-record",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Debates, questions, minutes and indexes, listed Assembly by Assembly. Each link opens the matching collection in Territory Stories, where the records can be searched."
+    },
+    {
+      "id": "wa-hansard",
+      "name": "WA Hansard search",
+      "custodian": "Parliament of Western Australia",
+      "jurisdiction": "wa",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.wa.gov.au/hansard/search",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "XML",
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1870,
+      "checked": null,
+      "description": "The official record of debates in the Legislative Council and Legislative Assembly, from 1870 to the present. View Hansard by day or search it; daily pages offer XML and PDF downloads."
+    },
+    {
+      "id": "aph-committees",
+      "name": "Parliamentary committees",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "domain": "committees",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Committees",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Search every Senate, House and joint committee and its inquiries. Hearing transcripts are reported by Hansard and held in ParlInfo."
+    },
+    {
+      "id": "aph-senate-estimates",
+      "name": "Senate estimates",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate"
+      ],
+      "domain": "committees",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Senate_estimates",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Estimates of government expenditure, examined by Senate committees in each budget cycle. The page leads to hearing transcripts, live proceedings and estimates questions on notice."
+    },
+    {
+      "id": "aph-estimates-transcripts",
+      "name": "Estimates transcript schedule",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate"
+      ],
+      "domain": "committees",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Hansard/Estimates_Transcript_Schedule",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Hansard transcripts for recent rounds of estimates hearings, in tables by date and committee. Earlier estimates transcripts, back to 1988, are in ParlInfo."
+    },
+    {
+      "id": "nsw-committees",
+      "name": "NSW Parliament committees",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/committees",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Browse the committees of the NSW Parliament, which consider issues, review proposed laws and take public input through inquiries."
+    },
+    {
+      "id": "vic-committees",
+      "name": "Parliament of Victoria committees",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.vic.gov.au/committees",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Committees formed from one house or both, the inquiries they hold and the input they call for from the community."
+    },
+    {
+      "id": "qld-committees",
+      "name": "Work of committees",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.qld.gov.au/Work-of-Committees",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Queensland's committees with their inquiries, publications, and live and archived broadcasts of hearings."
+    },
+    {
+      "id": "qld-estimates",
+      "name": "Queensland estimates hearings",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.qld.gov.au/Work-of-Committees/Estimates-Hearings",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Estimates hearings held by Queensland's committees, with former estimates hearings kept alongside."
+    },
+    {
+      "id": "sa-committees",
+      "name": "SA Parliament committees",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.sa.gov.au/en/Committees/Committees-Home",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The standing and temporary committees the Parliament forms from its own members to investigate issues as they arise."
+    },
+    {
+      "id": "tas-committees",
+      "name": "Tasmanian parliamentary committees",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.tas.gov.au/committees",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current and former committees of the Legislative Council, the House of Assembly and both Houses jointly."
+    },
+    {
+      "id": "act-committee-transcripts",
+      "name": "ACT committee transcripts",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/transcripts",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Transcripts of evidence taken at Assembly committee hearings. Hansard lists them by Assembly term and marks proof transcripts that may still be corrected."
+    },
+    {
+      "id": "nt-committees",
+      "name": "NT Legislative Assembly committees",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "committees",
+      "url": "https://parliament.nt.gov.au/committees",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Committees of the Legislative Assembly and their inquiries."
+    },
+    {
+      "id": "aph-votes-proceedings",
+      "name": "Votes and Proceedings",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "decisions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/HoR/Votes_and_Proceedings",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The official record of the proceedings and decisions of the House of Representatives and the Federation Chamber, and of members' attendance. Calendar links open HTML and PDF versions in ParlInfo."
+    },
+    {
+      "id": "aph-journals",
+      "name": "Journals of the Senate",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate"
+      ],
+      "domain": "decisions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/Senate_chamber_documents/Journals_of_the_Senate",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1901,
+      "checked": "2026-11-28",
+      "description": "The Senate's formal record for each sitting day, in PDF and HTML. Further links reach Journals back to 1973 in ParlInfo and back to 1901."
+    },
+    {
+      "id": "aph-house-divisions",
+      "name": "Divisions: House of Representatives",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "House of Representatives"
+      ],
+      "domain": "decisions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/HoR/Divisions",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The House of Representatives page for divisions, the recorded votes of the House."
+    },
+    {
+      "id": "aph-senate-divisions",
+      "name": "Divisions: Senate",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate"
+      ],
+      "domain": "decisions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/Senate_chamber_documents/Divisions",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The Senate page for divisions, the recorded votes of the Senate."
+    },
+    {
+      "id": "parlwork",
+      "name": "ParlWork",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "decisions",
+      "url": "https://parlwork.aph.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The business of both chambers as it happens: Senate Live with the Dynamic Red, House Live and Federation Live with Live Minutes, plus questions, notices of motion and bills."
+    },
+    {
+      "id": "nsw-votes-proceedings",
+      "name": "NSW Votes and proceedings",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/legislative-assembly/votes-proceedings",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The official record of proceedings in the Legislative Assembly on each sitting day: its minutes, recording resolutions and other events."
+    },
+    {
+      "id": "nsw-lc-minutes",
+      "name": "NSW Legislative Council minutes",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Council"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/legislative-council/minutes",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The Legislative Council's official record: the motions moved, the progress of bills and how members voted in each division."
+    },
+    {
+      "id": "vic-minutes",
+      "name": "Minutes of the Houses",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.vic.gov.au/parliamentary-activity/minutes-and-votes/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1996,
+      "checked": "2026-11-28",
+      "description": "Each House's official record of its actions and decisions, kept separate from Hansard. The database runs back to 1996, with older documents on a historical page."
+    },
+    {
+      "id": "vic-house-documents",
+      "name": "House documents search",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.vic.gov.au/parliamentary-activity/house-documents/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1996,
+      "checked": "2026-11-28",
+      "description": "Finds notice papers, minutes and other House documents for both Houses, back to 1996."
+    },
+    {
+      "id": "tas-live-votes",
+      "name": "Live Votes and Proceedings",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.tas.gov.au/house-of-assembly/live-votes-and-proceedings",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "An informal, short-form guide to House of Assembly proceedings, updated through each sitting day. The Votes and Proceedings remain the official record."
+    },
+    {
+      "id": "act-chamber-documents",
+      "name": "ACT chamber documents",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.act.gov.au/parliamentary-business/in-the-chamber/chamber-documents",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Minutes of Proceedings, notice papers, daily programs and questions on notice papers for each sitting day, in PDF and Word, with an index to the minutes."
+    },
+    {
+      "id": "aph-senate-qon",
+      "name": "Senate questions on notice",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate"
+      ],
+      "domain": "questions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/Senate_chamber_documents/qon",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 2013,
+      "checked": "2026-11-28",
+      "description": "A database of questions placed on notice in the Senate and the answers given, covering questions on the Notice Paper from 5 February 2013. Earlier answers are in Senate Hansard."
+    },
+    {
+      "id": "aph-questions-in-writing",
+      "name": "House questions in writing",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "House of Representatives"
+      ],
+      "domain": "questions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Chamber_documents/HoR/Questions_In_Writing",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "A database of questions placed on notice in the House of Representatives and the answers ministers gave. A list of unanswered questions is updated each sitting day."
+    },
+    {
+      "id": "aph-tabled-documents",
+      "name": "Tabled documents",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "domain": "questions",
+      "url": "https://www.aph.gov.au/Parliamentary_Business/Tabled_documents",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 2022,
+      "checked": "2026-11-28",
+      "description": "Documents presented in the Senate and the House of Representatives since 2022, the 47th Parliament, searchable by house and date."
+    },
+    {
+      "id": "nsw-questions",
+      "name": "NSW questions and answers tracking",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/questions-and-answers-tracking",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Questions asked by members in the Legislative Assembly and Legislative Council, listed by date with filters."
+    },
+    {
+      "id": "nsw-tabled-papers",
+      "name": "NSW tabled papers",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/tabled-papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Search and filter the list of tabled papers for tabling details and the documents themselves, including historic papers."
+    },
+    {
+      "id": "vic-questions",
+      "name": "Victorian questions and responses",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.vic.gov.au/parliamentary-activity/questions/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "A questions database holding responses to questions on notice. Questions and responses also appear in Hansard."
+    },
+    {
+      "id": "vic-tabled-documents",
+      "name": "Victorian tabled documents",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.vic.gov.au/parliamentary-activity/tabled-documents/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Documents formally presented to Parliament, with a search of what has been tabled."
+    },
+    {
+      "id": "qld-questions",
+      "name": "Questions on Notice and Answers",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Questions-on-Notice-and-Answers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1995,
+      "checked": "2026-11-28",
+      "description": "Questions on notice and their answers in two series: from 2004 onwards, and 1995 to 2003."
+    },
+    {
+      "id": "qld-tabled-papers",
+      "name": "Queensland tabled papers",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Tabled-Papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1860,
+      "checked": "2026-11-28",
+      "description": "Online tabled papers, and registers of Legislative Assembly tabled papers from May 1860 to September 2024."
+    },
+    {
+      "id": "qld-open-api",
+      "name": "Queensland Parliament Open API",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Open-Data",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Open data from the Legislative Assembly over a versioned public API: members, petitions, tabled papers and broadcasting. It is released under a Creative Commons licence and terms of service."
+    },
+    {
+      "id": "sa-questions",
+      "name": "SA parliamentary questions and answers",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://questions.parliament.sa.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Questions asked in the House of Assembly and Legislative Council, showing who asked, of whom, the portfolio and when the answer was tabled."
+    },
+    {
+      "id": "tas-ha-tabled-papers",
+      "name": "House of Assembly tabled papers",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.tas.gov.au/house-of-assembly/tabled-papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Papers tabled in the House of Assembly, listed year by year."
+    },
+    {
+      "id": "tas-lc-tabled-papers",
+      "name": "Legislative Council tabled papers",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.tas.gov.au/legislative-council/tabled-papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1998,
+      "checked": "2026-11-28",
+      "description": "Papers tabled in the Legislative Council, listed year by year from 1998."
+    },
+    {
+      "id": "act-questions",
+      "name": "ACT Assembly questions",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://questions.parliament.act.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The Legislative Assembly's dedicated questions site, reached from the In the Chamber pages."
+    },
+    {
+      "id": "act-question-time",
+      "name": "ACT question time transcripts",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.hansard.act.gov.au/hansard/questions.htm",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Proof transcripts of question time for recent sitting days. They are removed once the questions are published in the weekly Hansard."
+    },
+    {
+      "id": "act-tabled-papers",
+      "name": "ACT tabled papers",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.act.gov.au/parliamentary-business/in-the-chamber/tabled_papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Papers presented to the Legislative Assembly."
+    },
+    {
+      "id": "nt-written-questions",
+      "name": "NT written questions",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://parliament.nt.gov.au/business/written-questions",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Written questions asked in the Legislative Assembly."
+    },
+    {
+      "id": "nt-tabled-papers",
+      "name": "NT tabled papers",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://parliament.nt.gov.au/business/tabled-papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Papers tabled in the Legislative Assembly."
+    },
+    {
+      "id": "aph-senators-members",
+      "name": "Senators and Members",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "domain": "members",
+      "url": "https://www.aph.gov.au/Senators_and_Members",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current senators and members of the House of Representatives, with a list for each chamber."
+    },
+    {
+      "id": "parliamentary-handbook",
+      "name": "Parliamentary Handbook",
+      "custodian": "Parliamentary Library",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives"
+      ],
+      "domain": "members",
+      "url": "https://handbook.aph.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "CSV"
+      ],
+      "key_required": false,
+      "from": 1901,
+      "checked": "2026-11-28",
+      "description": "Biographical and parliamentary records from 1901 to today: members and senators, ministries, shadow ministries and elections. Search results download as CSV."
+    },
+    {
+      "id": "nsw-members",
+      "name": "NSW Members and Ministers",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Members of the Legislative Assembly and Legislative Council, including those serving as ministers."
+    },
+    {
+      "id": "vic-members",
+      "name": "Victorian Members of Parliament",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.vic.gov.au/members/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Search the members of both Houses by keyword or location."
+    },
+    {
+      "id": "qld-members",
+      "name": "Queensland current members",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.qld.gov.au/Members/Current-Members",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current members of the Legislative Assembly, including ministers and shadow ministers."
+    },
+    {
+      "id": "qld-former-members",
+      "name": "Former Members Register",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.qld.gov.au/Members/Former-Members/Former-Members-Register",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The register of former members of the Queensland Parliament."
+    },
+    {
+      "id": "sa-members",
+      "name": "SA member details",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.sa.gov.au/en/Members/Member-Details",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "A member search that opens on current members and can switch to former or all members."
+    },
+    {
+      "id": "tas-ha-members",
+      "name": "House of Assembly members",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.tas.gov.au/house-of-assembly/currentmembers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current members of the House of Assembly, with a contact list."
+    },
+    {
+      "id": "tas-lc-members",
+      "name": "Legislative Council members",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "Legislative Council"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.tas.gov.au/legislative-council/members",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current members of the Legislative Council, with a printable list."
+    },
+    {
+      "id": "act-members",
+      "name": "ACT current members",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.act.gov.au/members/current",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current members of the Legislative Assembly. Former members are listed alongside."
+    },
+    {
+      "id": "nt-members",
+      "name": "NT members",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "members",
+      "url": "https://parliament.nt.gov.au/members",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Members of the Legislative Assembly of the Northern Territory."
+    },
+    {
+      "id": "parlview",
+      "name": "ParlView",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "archive",
+      "url": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen/ParlView",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Video on demand for the Senate, the House, the Federation Chamber and committees, plus press conferences. Search by day or by date range."
+    },
+    {
+      "id": "aph-watch",
+      "name": "Watch, Read, Listen",
+      "custodian": "Parliament of Australia",
+      "jurisdiction": "cth",
+      "chambers": [
+        "Senate",
+        "House of Representatives",
+        "Federation Chamber"
+      ],
+      "domain": "archive",
+      "url": "https://www.aph.gov.au/News_and_Events/Watch_Read_Listen",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Live streams of the House of Representatives, the Federation Chamber and the Senate, a schedule of proceedings and the Parliament's YouTube channel."
+    },
+    {
+      "id": "nsw-webcasts",
+      "name": "NSW Parliament webcasts",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.nsw.gov.au/webcasts",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Live video of Legislative Assembly and Legislative Council sittings and of public committee hearings."
+    },
+    {
+      "id": "vic-browse-hansard",
+      "name": "Browse Hansard and Argus records",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.vic.gov.au/parliamentary-activity/hansard/hansard-debate",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1851,
+      "checked": "2026-11-28",
+      "description": "Hansard and Argus PDFs from 1851 to the present, by day or week, beside progressive publishing from 2018."
+    },
+    {
+      "id": "vic-watch",
+      "name": "Watch Parliament of Victoria",
+      "custodian": "Parliament of Victoria",
+      "jurisdiction": "vic",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.vic.gov.au/watch/",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Parliament videos, sorted by date and refined by topic."
+    },
+    {
+      "id": "qld-broadcasts",
+      "name": "Live and Archived Broadcasts",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Live-and-Archived-Broadcasts",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Live chamber and committee broadcasts, with archived chamber and committee video that can be searched and filtered."
+    },
+    {
+      "id": "qld-indexes",
+      "name": "Indexes to Debates",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Record-of-Proceedings/Indexes-to-Debates",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1860,
+      "checked": "2026-11-28",
+      "description": "Hansard's indexes to parliamentary debates from 1860, for tracking a bill, following a subject or finding a member's speeches."
+    },
+    {
+      "id": "sa-broadcast",
+      "name": "SA live broadcast",
+      "custodian": "Parliament of South Australia",
+      "jurisdiction": "sa",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.sa.gov.au/en/About-Parliament/Live-Broadcast",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "A live webcast of proceedings of the Parliament of South Australia on programmed sitting days."
+    },
+    {
+      "id": "tas-broadcast",
+      "name": "Tasmanian broadcast links",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.tas.gov.au/broadcast",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Streams for the House of Assembly, the Legislative Council and the committee rooms, listed with their next sitting times."
+    },
+    {
+      "id": "act-broadcast",
+      "name": "ACT Assembly broadcasting",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://broadcast.parliament.act.gov.au/",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Live streams and video on demand of Assembly proceedings and committee hearings."
+    },
+    {
+      "id": "act-previous-assemblies",
+      "name": "ACT previous Assemblies",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.act.gov.au/parliamentary-business/in-the-chamber/previous-assemblies",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Assembly documents from earlier terms, the route Hansard gives for previous years' records."
+    },
+    {
+      "id": "nt-broadcast",
+      "name": "NT parliamentary broadcast",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://parliament.nt.gov.au/about/broadcast",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Watch and listen to the broadcast of the Legislative Assembly."
+    },
+    {
+      "id": "territory-stories",
+      "name": "Territory Stories",
+      "custodian": "Northern Territory Government",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://territorystories.nt.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The Northern Territory's digital collection, where the Legislative Assembly's debates, questions, minutes and indexes are held and searched. Its ParliamentNT collection lists more than 63,000 items."
+    },
+    {
+      "id": "wa-hansard-archive",
+      "name": "WA Hansard and video archive",
+      "custodian": "Parliament of Western Australia",
+      "jurisdiction": "wa",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.wa.gov.au/hansard/hansard.nsf/screenDailyTranscriptsLA",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1870,
+      "checked": null,
+      "description": "Routes into debates of the 42nd Parliament, the 35th to 41st Parliaments from August 2000, and historical Hansard from 1870 to July 2000, with video galleries from the 40th Parliament on."
+    }
+  ]
+}

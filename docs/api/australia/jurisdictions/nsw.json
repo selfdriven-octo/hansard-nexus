@@ -1,0 +1,194 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "nsw",
+    "name": "New South Wales"
+  },
+  "count": 9,
+  "sources": [
+    {
+      "id": "nsw-hansard",
+      "name": "NSW Hansard and House papers",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/hansard",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Browse both Houses by month, or search Hansard transcripts, tabled papers and minutes together. Other routes search by member or by bill."
+    },
+    {
+      "id": "nsw-hansard-api",
+      "name": "NSW Hansard API",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/hansard/hansard-api",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "XML",
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1991,
+      "checked": "2026-11-28",
+      "description": "A public API for sitting dates, members, bills and Hansard contents: daily transcripts in XML and PDF, a table of contents for each day, and fragments by topic or bill. It covers September 1991 to the present."
+    },
+    {
+      "id": "nsw-committees",
+      "name": "NSW Parliament committees",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/committees",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Browse the committees of the NSW Parliament, which consider issues, review proposed laws and take public input through inquiries."
+    },
+    {
+      "id": "nsw-votes-proceedings",
+      "name": "NSW Votes and proceedings",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/legislative-assembly/votes-proceedings",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The official record of proceedings in the Legislative Assembly on each sitting day: its minutes, recording resolutions and other events."
+    },
+    {
+      "id": "nsw-lc-minutes",
+      "name": "NSW Legislative Council minutes",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Council"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/legislative-council/minutes",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The Legislative Council's official record: the motions moved, the progress of bills and how members voted in each division."
+    },
+    {
+      "id": "nsw-questions",
+      "name": "NSW questions and answers tracking",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/questions-and-answers-tracking",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Questions asked by members in the Legislative Assembly and Legislative Council, listed by date with filters."
+    },
+    {
+      "id": "nsw-tabled-papers",
+      "name": "NSW tabled papers",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.nsw.gov.au/parliamentary-business/tabled-papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Search and filter the list of tabled papers for tabling details and the documents themselves, including historic papers."
+    },
+    {
+      "id": "nsw-members",
+      "name": "NSW Members and Ministers",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.nsw.gov.au/members-and-electorates/members-and-ministers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Members of the Legislative Assembly and Legislative Council, including those serving as ministers."
+    },
+    {
+      "id": "nsw-webcasts",
+      "name": "NSW Parliament webcasts",
+      "custodian": "Parliament of NSW",
+      "jurisdiction": "nsw",
+      "chambers": [
+        "Legislative Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.nsw.gov.au/webcasts",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Live video of Legislative Assembly and Legislative Council sittings and of public committee hearings."
+    }
+  ]
+}

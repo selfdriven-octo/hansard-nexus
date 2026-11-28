@@ -1,0 +1,210 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "qld",
+    "name": "Queensland"
+  },
+  "count": 10,
+  "sources": [
+    {
+      "id": "qld-record-of-proceedings",
+      "name": "Record of Proceedings (Hansard)",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Record-of-Proceedings",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The official record of the debates and procedures of the Legislative Assembly, commonly called Hansard. Browse by sitting date or open the latest sitting week."
+    },
+    {
+      "id": "qld-committees",
+      "name": "Work of committees",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.qld.gov.au/Work-of-Committees",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Queensland's committees with their inquiries, publications, and live and archived broadcasts of hearings."
+    },
+    {
+      "id": "qld-estimates",
+      "name": "Queensland estimates hearings",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.qld.gov.au/Work-of-Committees/Estimates-Hearings",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Estimates hearings held by Queensland's committees, with former estimates hearings kept alongside."
+    },
+    {
+      "id": "qld-questions",
+      "name": "Questions on Notice and Answers",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Questions-on-Notice-and-Answers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1995,
+      "checked": "2026-11-28",
+      "description": "Questions on notice and their answers in two series: from 2004 onwards, and 1995 to 2003."
+    },
+    {
+      "id": "qld-tabled-papers",
+      "name": "Queensland tabled papers",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Tabled-Papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1860,
+      "checked": "2026-11-28",
+      "description": "Online tabled papers, and registers of Legislative Assembly tabled papers from May 1860 to September 2024."
+    },
+    {
+      "id": "qld-open-api",
+      "name": "Queensland Parliament Open API",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Open-Data",
+      "access": [
+        "API"
+      ],
+      "standards": [
+        "OpenAPI"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Open data from the Legislative Assembly over a versioned public API: members, petitions, tabled papers and broadcasting. It is released under a Creative Commons licence and terms of service."
+    },
+    {
+      "id": "qld-members",
+      "name": "Queensland current members",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.qld.gov.au/Members/Current-Members",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current members of the Legislative Assembly, including ministers and shadow ministers."
+    },
+    {
+      "id": "qld-former-members",
+      "name": "Former Members Register",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.qld.gov.au/Members/Former-Members/Former-Members-Register",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The register of former members of the Queensland Parliament."
+    },
+    {
+      "id": "qld-broadcasts",
+      "name": "Live and Archived Broadcasts",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Live-and-Archived-Broadcasts",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Live chamber and committee broadcasts, with archived chamber and committee video that can be searched and filtered."
+    },
+    {
+      "id": "qld-indexes",
+      "name": "Indexes to Debates",
+      "custodian": "Queensland Parliament",
+      "jurisdiction": "qld",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.qld.gov.au/Work-of-the-Assembly/Record-of-Proceedings/Indexes-to-Debates",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1860,
+      "checked": "2026-11-28",
+      "description": "Hansard's indexes to parliamentary debates from 1860, for tracking a bill, following a subject or finding a member's speeches."
+    }
+  ]
+}

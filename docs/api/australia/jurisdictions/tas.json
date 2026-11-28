@@ -1,0 +1,206 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "tas",
+    "name": "Tasmania"
+  },
+  "count": 10,
+  "sources": [
+    {
+      "id": "tas-hansard",
+      "name": "Parliament of Tasmania Hansard",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.tas.gov.au/hansard",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Search the whole Hansard collection, or narrow by House of Assembly or Legislative Council member. Quick links lead to this year's sitting days and the bills debated."
+    },
+    {
+      "id": "tas-ha-proceedings",
+      "name": "House of Assembly chamber proceedings",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.tas.gov.au/house-of-assembly/chamber-proceedings",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 2018,
+      "checked": "2026-11-28",
+      "description": "House of Assembly proceedings by sitting calendar, one calendar a year, with 2018 to 2022 grouped together."
+    },
+    {
+      "id": "tas-lc-proceedings",
+      "name": "Legislative Council chamber proceedings",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "Legislative Council"
+      ],
+      "domain": "debates",
+      "url": "https://www.parliament.tas.gov.au/legislative-council/chamber-proceedings",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 2018,
+      "checked": "2026-11-28",
+      "description": "Legislative Council proceedings by sitting calendar, one calendar a year, with 2018 to 2022 grouped together."
+    },
+    {
+      "id": "tas-committees",
+      "name": "Tasmanian parliamentary committees",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.tas.gov.au/committees",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current and former committees of the Legislative Council, the House of Assembly and both Houses jointly."
+    },
+    {
+      "id": "tas-live-votes",
+      "name": "Live Votes and Proceedings",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.tas.gov.au/house-of-assembly/live-votes-and-proceedings",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "An informal, short-form guide to House of Assembly proceedings, updated through each sitting day. The Votes and Proceedings remain the official record."
+    },
+    {
+      "id": "tas-ha-tabled-papers",
+      "name": "House of Assembly tabled papers",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.tas.gov.au/house-of-assembly/tabled-papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Papers tabled in the House of Assembly, listed year by year."
+    },
+    {
+      "id": "tas-lc-tabled-papers",
+      "name": "Legislative Council tabled papers",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "Legislative Council"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.tas.gov.au/legislative-council/tabled-papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": 1998,
+      "checked": "2026-11-28",
+      "description": "Papers tabled in the Legislative Council, listed year by year from 1998."
+    },
+    {
+      "id": "tas-ha-members",
+      "name": "House of Assembly members",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.tas.gov.au/house-of-assembly/currentmembers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current members of the House of Assembly, with a contact list."
+    },
+    {
+      "id": "tas-lc-members",
+      "name": "Legislative Council members",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "Legislative Council"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.tas.gov.au/legislative-council/members",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current members of the Legislative Council, with a printable list."
+    },
+    {
+      "id": "tas-broadcast",
+      "name": "Tasmanian broadcast links",
+      "custodian": "Parliament of Tasmania",
+      "jurisdiction": "tas",
+      "chambers": [
+        "House of Assembly",
+        "Legislative Council"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.tas.gov.au/broadcast",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Streams for the House of Assembly, the Legislative Council and the committee rooms, listed with their next sitting times."
+    }
+  ]
+}

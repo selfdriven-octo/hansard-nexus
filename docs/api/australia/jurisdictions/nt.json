@@ -1,0 +1,146 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "nt",
+    "name": "Northern Territory"
+  },
+  "count": 7,
+  "sources": [
+    {
+      "id": "nt-parliamentary-record",
+      "name": "NT Parliamentary Record",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "debates",
+      "url": "https://parliament.nt.gov.au/business/parliamentary-record",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Debates, questions, minutes and indexes, listed Assembly by Assembly. Each link opens the matching collection in Territory Stories, where the records can be searched."
+    },
+    {
+      "id": "nt-committees",
+      "name": "NT Legislative Assembly committees",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "committees",
+      "url": "https://parliament.nt.gov.au/committees",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Committees of the Legislative Assembly and their inquiries."
+    },
+    {
+      "id": "nt-written-questions",
+      "name": "NT written questions",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://parliament.nt.gov.au/business/written-questions",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Written questions asked in the Legislative Assembly."
+    },
+    {
+      "id": "nt-tabled-papers",
+      "name": "NT tabled papers",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://parliament.nt.gov.au/business/tabled-papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Papers tabled in the Legislative Assembly."
+    },
+    {
+      "id": "nt-members",
+      "name": "NT members",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "members",
+      "url": "https://parliament.nt.gov.au/members",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Members of the Legislative Assembly of the Northern Territory."
+    },
+    {
+      "id": "nt-broadcast",
+      "name": "NT parliamentary broadcast",
+      "custodian": "Legislative Assembly of the Northern Territory",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://parliament.nt.gov.au/about/broadcast",
+      "access": [
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Watch and listen to the broadcast of the Legislative Assembly."
+    },
+    {
+      "id": "territory-stories",
+      "name": "Territory Stories",
+      "custodian": "Northern Territory Government",
+      "jurisdiction": "nt",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://territorystories.nt.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The Northern Territory's digital collection, where the Legislative Assembly's debates, questions, minutes and indexes are held and searched. Its ParliamentNT collection lists more than 63,000 items."
+    }
+  ]
+}

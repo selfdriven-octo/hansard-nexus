@@ -1,0 +1,191 @@
+{
+  "name": "hansard.nexus",
+  "edition": "Australia",
+  "version": "1.0.0",
+  "checked": "2026-11-28",
+  "jurisdiction": {
+    "id": "act",
+    "name": "Australian Capital Territory"
+  },
+  "count": 9,
+  "sources": [
+    {
+      "id": "act-hansard",
+      "name": "ACT Hansard",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "debates",
+      "url": "https://www.hansard.act.gov.au/",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": 1989,
+      "checked": "2026-11-28",
+      "description": "Debates of the Legislative Assembly in HTML and PDF, with a table of contents for each sitting day and subject and speech indexes from 1989. The final PDF transcripts are the official Hansard."
+    },
+    {
+      "id": "act-committee-transcripts",
+      "name": "ACT committee transcripts",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "committees",
+      "url": "https://www.parliament.act.gov.au/parliamentary-business/in-committees/transcripts",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Transcripts of evidence taken at Assembly committee hearings. Hansard lists them by Assembly term and marks proof transcripts that may still be corrected."
+    },
+    {
+      "id": "act-chamber-documents",
+      "name": "ACT chamber documents",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "decisions",
+      "url": "https://www.parliament.act.gov.au/parliamentary-business/in-the-chamber/chamber-documents",
+      "access": [
+        "Portal",
+        "Download"
+      ],
+      "standards": [
+        "PDF"
+      ],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Minutes of Proceedings, notice papers, daily programs and questions on notice papers for each sitting day, in PDF and Word, with an index to the minutes."
+    },
+    {
+      "id": "act-questions",
+      "name": "ACT Assembly questions",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://questions.parliament.act.gov.au/",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "The Legislative Assembly's dedicated questions site, reached from the In the Chamber pages."
+    },
+    {
+      "id": "act-question-time",
+      "name": "ACT question time transcripts",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.hansard.act.gov.au/hansard/questions.htm",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Proof transcripts of question time for recent sitting days. They are removed once the questions are published in the weekly Hansard."
+    },
+    {
+      "id": "act-tabled-papers",
+      "name": "ACT tabled papers",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "questions",
+      "url": "https://www.parliament.act.gov.au/parliamentary-business/in-the-chamber/tabled_papers",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Papers presented to the Legislative Assembly."
+    },
+    {
+      "id": "act-members",
+      "name": "ACT current members",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "members",
+      "url": "https://www.parliament.act.gov.au/members/current",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Current members of the Legislative Assembly. Former members are listed alongside."
+    },
+    {
+      "id": "act-broadcast",
+      "name": "ACT Assembly broadcasting",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://broadcast.parliament.act.gov.au/",
+      "access": [
+        "Portal",
+        "Video"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Live streams and video on demand of Assembly proceedings and committee hearings."
+    },
+    {
+      "id": "act-previous-assemblies",
+      "name": "ACT previous Assemblies",
+      "custodian": "ACT Legislative Assembly",
+      "jurisdiction": "act",
+      "chambers": [
+        "Legislative Assembly"
+      ],
+      "domain": "archive",
+      "url": "https://www.parliament.act.gov.au/parliamentary-business/in-the-chamber/previous-assemblies",
+      "access": [
+        "Portal"
+      ],
+      "standards": [],
+      "key_required": false,
+      "from": null,
+      "checked": "2026-11-28",
+      "description": "Assembly documents from earlier terms, the route Hansard gives for previous years' records."
+    }
+  ]
+}
